@@ -2934,6 +2934,7 @@ markers:
   - {type: punctuation, offset: 11867, content: (, id: KR3j0066_WYG_020-bkkpn67}
   - {type: punctuation, offset: 11868, content: /, id: KR3j0066_WYG_020-bkkpn68}
   - {type: punctuation, offset: 11868, content: ), id: KR3j0066_WYG_020-bkkpn69}
+  - {type: 'voice:problem', offset: 11868, length: 0, id: KR3j0066_WYG_020-bkkvprob1, source: parens, bucket: body, code: stray-close, message: unexpected ')' at offset 11868 with no matching '('}
   - {type: 'kr:newline', offset: 11884, content: '
 
       ', id: KR3j0066_WYG_020-bkkkrnewl656}
@@ -3754,4 +3755,4 @@ markers:
 
       ', id: KR3j0066_WYG_020-bkkkrnewl845}
   back: []
-hash: sha256:77008784ff6245cbfe6a55096dcb8daa033b0719a0001179cabbfe0f048e547d
+hash: sha256:babcda192d732be27562e9b59e1948a5f713feb818b5fb7fe2a1443eedccc0b7
